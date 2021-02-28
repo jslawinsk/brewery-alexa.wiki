@@ -1,0 +1,1 @@
+Alexa interface to brewery-services API. The Brewery Services Dashboard is presented by the Alexa voice interface and also as an Alexa Card. The Brewery Services restful API is used to retrieve current Brewery Metrics.
